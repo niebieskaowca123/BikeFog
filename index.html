@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<title>RideFog</title>
+<meta name="theme-color" content="#0f1220">
+<meta name="description" content="Ride bikes, e-bikes, scooters and motorbikes and uncover the map as you go.">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="lib/leaflet.css">
+<link rel="stylesheet" href="css/app.css">
+</head><body>
+<div id="app">
+ <main>
+  <section id="v-map" class="view on">
+   <div id="mapwrap"><div id="map"></div><canvas id="fog"></canvas></div>
+   <div id="mapMsg" class="muted"></div>
+   <div id="top"><button id="chipVeh" class="chip"></button><div id="chipPct" class="chip">🗺️ 0%</div></div>
+   <div id="side"><button id="btnLoc" class="fab on" aria-label="Center on me">🎯</button><button id="btnZin" class="fab" aria-label="Zoom in">＋</button><button id="btnZout" class="fab" aria-label="Zoom out">－</button><button id="btnSos" class="fab sos" aria-label="Hold for SOS">SOS</button></div>
+   <div id="card"><div id="stats3"><div><b id="sSpd">0</b><small id="sUnit">km/h</small></div><div><b id="sDist">0.00</b><small id="sDu">km</small></div><div><b id="sTime">0:00</b><small>time</small></div></div><button id="btnRide">Start ride</button></div>
+  </section>
+  <section id="v-garage" class="view"></section>
+  <section id="v-stats" class="view"></section>
+  <section id="v-friends" class="view"></section>
+  <section id="v-set" class="view"></section>
+ </main>
+ <nav id="nav">
+  <button data-v="map" class="on"><span>🗺️</span>Map</button>
+  <button data-v="garage"><span>🚲</span>Garage</button>
+  <button data-v="stats"><span>🏅</span>Stats</button>
+  <button data-v="friends"><span>🤝</span>Friends</button>
+  <button data-v="set"><span>⚙️</span>Settings</button>
+ </nav>
+ <div id="toast"></div><div id="modal"></div>
+</div>
+<script src="config.js"></script>
+<script src="lib/leaflet.js"></script>
+<script src="js/data.js"></script>
+<script src="js/map.js"></script>
+<script src="js/social.js"></script>
+<script src="js/app.js"></script>
+</body></html>
